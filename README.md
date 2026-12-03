@@ -1,5 +1,3 @@
-<img width="1920" height="1080" alt="{C0150D5A-FB77-4642-9472-5612E3AF0617}" src="https://github.com/user-attachments/assets/5bbc494f-69fa-4988-839e-9c5fe006e375" /># CodeOwl — Architecture & Database Design
-
 > **Note:** This repository contains only the database schema and architectural documentation.
 > Source code is closed-source. This repo exists to showcase the system design and technical decisions.
 
