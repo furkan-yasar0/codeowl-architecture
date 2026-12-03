@@ -1,4 +1,4 @@
-# CodeOwl — Architecture & Database Design
+<img width="1920" height="1080" alt="{C0150D5A-FB77-4642-9472-5612E3AF0617}" src="https://github.com/user-attachments/assets/5bbc494f-69fa-4988-839e-9c5fe006e375" /># CodeOwl — Architecture & Database Design
 
 > **Note:** This repository contains only the database schema and architectural documentation.
 > Source code is closed-source. This repo exists to showcase the system design and technical decisions.
@@ -16,7 +16,7 @@ CodeOwl is a full-featured **developer community platform** built with PHP 8.x a
 | Backend | PHP 8.x (Native) |
 | Database | MySQL / MariaDB |
 | Auth | Google OAuth 2.0 |
-| Security | Prepared Statements, hash-based file naming |
+| Security | Hash-based file naming, category-based MIME type check |
 
 ## Core Features
 
@@ -158,7 +158,7 @@ CodeOwl, PHP 8.x ve MySQL ile geliştirilmiş kapsamlı bir **yazılımcı toplu
 | Backend | PHP 8.x (Native) |
 | Veritabanı | MySQL / MariaDB |
 | Kimlik Doğrulama | Google OAuth 2.0 |
-| Güvenlik | Prepared Statements, hash tabanlı dosya isimlendirme |
+| Güvenlik | Hash tabanlı dosya isimlendirme, Kategori tabanlı MIME türü kontrol |
 
 ## Temel Özellikler
 
