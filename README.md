@@ -16,7 +16,6 @@ CodeOwl is a full-featured **developer community platform** built with PHP 8.x a
 | Backend | PHP 8.x (Native) |
 | Database | MySQL / MariaDB |
 | Auth | Google OAuth 2.0 |
-| Encryption | OpenSSL — AES-128-CBC |
 | Security | Prepared Statements, hash-based file naming |
 
 ## Core Features
@@ -28,7 +27,6 @@ CodeOwl is a full-featured **developer community platform** built with PHP 8.x a
 - **RBAC** — Admin / Premium / Member roles
 - **Admin Panel** — User moderation, ban/unban
 - **Google OAuth 2.0** — Single sign-on with automatic account creation
-- **AES-128-CBC Encryption** — Password encryption via OpenSSL
 
 ## Database Architecture
 
@@ -160,7 +158,6 @@ CodeOwl, PHP 8.x ve MySQL ile geliştirilmiş kapsamlı bir **yazılımcı toplu
 | Backend | PHP 8.x (Native) |
 | Veritabanı | MySQL / MariaDB |
 | Kimlik Doğrulama | Google OAuth 2.0 |
-| Şifreleme | OpenSSL — AES-128-CBC |
 | Güvenlik | Prepared Statements, hash tabanlı dosya isimlendirme |
 
 ## Temel Özellikler
@@ -172,7 +169,6 @@ CodeOwl, PHP 8.x ve MySQL ile geliştirilmiş kapsamlı bir **yazılımcı toplu
 - **RBAC** — Admin / Premium / Member rolleri
 - **Admin Paneli** — Kullanıcı moderasyonu, ban/ban kaldırma
 - **Google OAuth 2.0** — Tek tıkla giriş, otomatik hesap oluşturma
-- **AES-128-CBC Şifreleme** — OpenSSL ile parola şifreleme
 
 ## Veritabanı Mimarisi
 
