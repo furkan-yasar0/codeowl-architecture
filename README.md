@@ -1,5 +1,7 @@
 # CodeOwl — Architecture & Database Design
 
+*🇬🇧 English · 🇹🇷 [Türkçe](#-türkçe)*
+
 > **Note:** This repository contains only the database schema and architectural documentation.
 > Source code is closed-source. This repo exists to showcase the system design and technical decisions.
 
@@ -135,6 +137,8 @@ erDiagram
 ```
 
 ---
+
+## 🇹🇷 Türkçe
 
 # CodeOwl — Mimari ve Veritabanı Tasarımı
 
