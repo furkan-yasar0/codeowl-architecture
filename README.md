@@ -7,7 +7,7 @@
 
 ## What is CodeOwl?
 
-CodeOwl.io is a **coding-education platform**. This repository documents the architecture of the **community modules I built** — forum, DevHub (project sharing), direct messaging, follow system, RBAC and admin — together with their database schema. The learning core (courses, AI tutor) is not part of this repo. **Live:** [codeowl.io](https://codeowl.io/)
+CodeOwl.io is a **coding-education platform**. I built the backend of its community modules — forum, DevHub (project sharing), direct messaging, follow system, RBAC and admin — and this repository documents their database schema and architecture. The learning core (courses, AI tutor) is not part of this repo. **Live:** [codeowl.io](https://codeowl.io/)
 
 ## Tech Stack
 
@@ -18,7 +18,7 @@ CodeOwl.io is a **coding-education platform**. This repository documents the arc
 | Auth | Google OAuth 2.0 |
 | Security | Hash-based file naming, category-based MIME type check |
 
-## Core Features (modules I built)
+## Core Features (backend built by me)
 
 - **Forum** — Topic creation, code file uploads, like/dislike, comments
 - **DevHub** — ZIP-based open-source project sharing with category filtering
@@ -136,10 +136,6 @@ erDiagram
 
 ---
 
-*Community modules designed & built by [Furkan Yaşar](https://linkedin.com/in/furkan-yasar0)*
-
----
-
 # CodeOwl — Mimari ve Veritabanı Tasarımı
 
 > **Not:** Bu repo yalnızca veritabanı şemasını ve mimari dokümantasyonu içermektedir.
@@ -149,7 +145,7 @@ erDiagram
 
 ## CodeOwl Nedir?
 
-CodeOwl.io bir **kodlama eğitim platformudur**. Bu repo, platformun **benim geliştirdiğim topluluk modüllerinin** — forum, DevHub (proje paylaşımı), özel mesajlaşma, takip sistemi, RBAC ve admin — mimarisini ve veritabanı şemasını belgeler. Eğitim çekirdeği (kurslar, AI tutor) bu reponun kapsamında değildir. **Canlı:** [codeowl.io](https://codeowl.io/)
+CodeOwl.io bir **kodlama eğitim platformudur**. Platformun topluluk modüllerinin — forum, DevHub (proje paylaşımı), özel mesajlaşma, takip, RBAC ve admin — backend'ini ben geliştirdim; bu repo da bu modüllerin veritabanı şemasını ve mimarisini belgeler. Eğitim çekirdeği (kurslar, AI tutor) bu reponun kapsamında değildir. **Canlı:** [codeowl.io](https://codeowl.io/)
 
 ## Teknoloji Yığını
 
@@ -160,7 +156,7 @@ CodeOwl.io bir **kodlama eğitim platformudur**. Bu repo, platformun **benim gel
 | Kimlik Doğrulama | Google OAuth 2.0 |
 | Güvenlik | Hash tabanlı dosya isimlendirme, Kategori tabanlı MIME türü kontrol |
 
-## Temel Özellikler (geliştirdiğim modüller)
+## Temel Özellikler (backend'ini geliştirdim)
 
 - **Forum** — Konu açma, kod dosyası yükleme, beğeni/beğenmeme, yorumlar
 - **DevHub** — ZIP tabanlı açık kaynak proje paylaşımı
@@ -273,7 +269,3 @@ erDiagram
     string getFollowed
   }
 ```
-
----
-
-*Topluluk modülleri [Furkan Yaşar](https://linkedin.com/in/furkan-yasar0) tarafından tasarlandı ve geliştirildi.*
