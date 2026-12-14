@@ -1,3 +1,5 @@
+# CodeOwl — Architecture & Database Design
+
 > **Note:** This repository contains only the database schema and architectural documentation.
 > Source code is closed-source. This repo exists to showcase the system design and technical decisions.
 
@@ -5,7 +7,7 @@
 
 ## What is CodeOwl?
 
-CodeOwl is a full-featured **developer community platform** built with PHP 8.x and MySQL. It allows developers to share code snippets, open-source projects, and communicate with each other through a forum and direct messaging system.
+CodeOwl.io is a **coding-education platform**. This repository documents the architecture of the **community modules I built** — forum, DevHub (project sharing), direct messaging, follow system, RBAC and admin — together with their database schema. The learning core (courses, AI tutor) is not part of this repo. **Live:** [codeowl.io](https://codeowl.io/)
 
 ## Tech Stack
 
@@ -16,7 +18,7 @@ CodeOwl is a full-featured **developer community platform** built with PHP 8.x a
 | Auth | Google OAuth 2.0 |
 | Security | Hash-based file naming, category-based MIME type check |
 
-## Core Features
+## Core Features (modules I built)
 
 - **Forum** — Topic creation, code file uploads, like/dislike, comments
 - **DevHub** — ZIP-based open-source project sharing with category filtering
@@ -134,7 +136,7 @@ erDiagram
 
 ---
 
-*Built by [Furkan Yaşar](https://linkedin.com/in/furkan-yasar0)*
+*Community modules designed & built by [Furkan Yaşar](https://linkedin.com/in/furkan-yasar0)*
 
 ---
 
@@ -147,7 +149,7 @@ erDiagram
 
 ## CodeOwl Nedir?
 
-CodeOwl, PHP 8.x ve MySQL ile geliştirilmiş kapsamlı bir **yazılımcı topluluk platformudur**. Geliştiriciler kod parçacıklarını ve açık kaynak projelerini paylaşabilir, forum ve özel mesajlaşma sistemi üzerinden iletişim kurabilir.
+CodeOwl.io bir **kodlama eğitim platformudur**. Bu repo, platformun **benim geliştirdiğim topluluk modüllerinin** — forum, DevHub (proje paylaşımı), özel mesajlaşma, takip sistemi, RBAC ve admin — mimarisini ve veritabanı şemasını belgeler. Eğitim çekirdeği (kurslar, AI tutor) bu reponun kapsamında değildir. **Canlı:** [codeowl.io](https://codeowl.io/)
 
 ## Teknoloji Yığını
 
@@ -158,7 +160,7 @@ CodeOwl, PHP 8.x ve MySQL ile geliştirilmiş kapsamlı bir **yazılımcı toplu
 | Kimlik Doğrulama | Google OAuth 2.0 |
 | Güvenlik | Hash tabanlı dosya isimlendirme, Kategori tabanlı MIME türü kontrol |
 
-## Temel Özellikler
+## Temel Özellikler (geliştirdiğim modüller)
 
 - **Forum** — Konu açma, kod dosyası yükleme, beğeni/beğenmeme, yorumlar
 - **DevHub** — ZIP tabanlı açık kaynak proje paylaşımı
@@ -196,7 +198,7 @@ CodeOwl, PHP 8.x ve MySQL ile geliştirilmiş kapsamlı bir **yazılımcı toplu
 
 **Dosya Güvenliği:** Dosyalar zaman damgalı hash ile yeniden adlandırılır. MIME tipi kategoriye göre doğrulanır.
 
-## ER Diagram
+## ER Diyagramı
 
 ```mermaid
 erDiagram
@@ -274,4 +276,4 @@ erDiagram
 
 ---
 
-*Built by [Furkan Yaşar](https://linkedin.com/in/furkan-yasar0)*
+*Topluluk modülleri [Furkan Yaşar](https://linkedin.com/in/furkan-yasar0) tarafından tasarlandı ve geliştirildi.*
